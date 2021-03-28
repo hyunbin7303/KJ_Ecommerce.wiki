@@ -1,1 +1,1 @@
-tedst
+Entity Framework Core Commandhttps://github.com/hyunbin7303/KJ_Ecommerce/wiki/_new
