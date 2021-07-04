@@ -8,4 +8,7 @@ For our case, we use JWT Token authentication; it is a way of attaching a token 
 
 ### JWT Token.
 #### Symmetric Keys.
-It is also known as a shared key or shared secret, which is kept on both the Ecommerce API and the Identity service that is issuing tokens. The authorization server signs the token  
+It is also known as a shared key or shared secret, which is kept on both the Ecommerce API and the Identity service that is issuing tokens. The authorization server signs the token...
+
+
+
