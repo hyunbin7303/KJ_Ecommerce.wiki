@@ -10,5 +10,8 @@ Event Scenario.
 5. Contact.
 etc.... 
 
-### Order transaction success case.
+## Order Service requirement.
+The Order APIs provide the following features.
+* Management shopping carts, payment and purchase orders.
+* Process orders:
 
