@@ -8,14 +8,16 @@ www.kevins-bike-store.com/products/
 
 ### GET All Products
 /api/product
+\
+Response: `Product` list 
 
 ### GET Product
 /api/product/
 \
-Response: List<Product> 
+Response: 
 
-### GET Product Details
-/api/
+### POST Create Product
+/api/product?{Product:product}
 \
 Response: 
 
@@ -24,7 +26,7 @@ Response:
 ### GET All Cart
 /api/cart
 \
-Response: List `Cart`
+Response: `Cart` list
 
 ### GET Cart
 /api/getcart?{string:cartId}
