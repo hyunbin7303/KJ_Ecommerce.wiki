@@ -11,18 +11,22 @@ www.kevins-bike-store.com/products/
 
 ### GET Product
 /api/product/
-\ Response: List<Product> 
+\
+Response: List<Product> 
 
 ### GET Product Details
 /api/
-\Response: 
+\
+Response: 
 
 ## Cart
 
 ### GET All Cart
 /api/cart
-Response: List<Cart>
+\
+Response: List`Cart`
 
 ### GET All Cart Items
 /api/cartitemsall
-Response: List<CartItem>
+\
+Response: List`CartItem`
