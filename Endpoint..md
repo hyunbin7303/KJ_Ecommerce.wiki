@@ -24,9 +24,30 @@ Response:
 ### GET All Cart
 /api/cart
 \
-Response: List`Cart`
+Response: List `Cart`
 
-### GET All Cart Items
-/api/cartitemsall
+### GET Cart
+/api/getcart?{string:cartId}
 \
-Response: List`CartItem`
+Response: `Cart`
+
+### POST New Shopping Cart 
+/api/NewShoppingCart?{string:userId}
+\
+Response: `Cart`
+
+### POST Add Cart Item 
+/api/AddCartItem?{string:userId,int:productId,int:quantity}
+\
+Response: OK
+
+### PUT Remove Cart Item 
+/api/RemoveCartItem?{string:cartId,string:cartItemId}
+\
+Response: OK
+
+### DELETE Delete Cart 
+/api/cart?{string:cartId}
+\
+Response: OK
+
