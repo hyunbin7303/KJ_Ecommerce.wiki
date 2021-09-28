@@ -5,3 +5,13 @@ https://developer.bigcommerce.com/api-reference/store-management/catalog
 \
 ## Product
 www.jkecommerce.com/products/
+
+Get All Products
+/api/product
+
+Get Product
+/api/product/
+
+Get Product Details
+/api/
+
