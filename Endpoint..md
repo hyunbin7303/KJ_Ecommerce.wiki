@@ -4,14 +4,25 @@ Requests can be authenticated by sending an access token via
 https://developer.bigcommerce.com/api-reference/store-management/catalog
 \
 ## Product
-www.jkecommerce.com/products/
+www.kevins-bike-store.com/products/
 
-### Get All Products
+### GET All Products
 /api/product
 
-### Get Product
+### GET Product
 /api/product/
+Response: List<Product> 
 
-### Get Product Details
+### GET Product Details
 /api/
+Response: 
 
+## Cart
+
+### GET All Cart
+/api/cart
+Response: List<Cart>
+
+### GET All Cart Items
+/api/cartitemsall
+Response: List<CartItem>
