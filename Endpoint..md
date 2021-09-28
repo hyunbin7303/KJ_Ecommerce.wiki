@@ -16,7 +16,7 @@ Response: List<Product>
 
 ### GET Product Details
 /api/
-Response: 
+\Response: 
 
 ## Cart
 
