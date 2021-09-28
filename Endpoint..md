@@ -11,8 +11,7 @@ www.kevins-bike-store.com/products/
 
 ### GET Product
 /api/product/
-\
-Response: List<Product> 
+\ Response: List<Product> 
 
 ### GET Product Details
 /api/
