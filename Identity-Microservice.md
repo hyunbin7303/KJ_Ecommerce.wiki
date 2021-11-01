@@ -12,3 +12,11 @@ It is also known as a shared key or shared secret, which is kept on both the Eco
 
 
 
+### Rules for developing Identity Service.
+There are few things that we need to keep in mind:
+* Authentication / Authorization logic should be handled for every microservice and the portion of the global logic should be implemented in the same way. Also, the global logic of authentication / authorization should not be written in the microservice application. 
+
+
+
+
+
